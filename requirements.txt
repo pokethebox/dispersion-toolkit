@@ -1,0 +1,6 @@
+numpy
+scipy
+pandas
+requests
+openpyxl
+pytest

@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-08-30T09:34:06.764793+00:00",
+  "ground_truth": "Kincaid Power Station SO2, EPA/EPRI AERMOD evaluation database, April-August 1980",
+  "fast_simulator_with_briggs_rise": {
+    "n": 49804,
+    "pearson_r": -0.006,
+    "pearson_p": 0.1842110021210559,
+    "spearman_r": 0.1548,
+    "mae_ug_m3": 208.9786,
+    "median_predicted_over_observed_ratio": 0.0,
+    "mean_observed_ug_m3": 22.531,
+    "mean_predicted_ug_m3": 193.442,
+    "FB": -1.5827,
+    "NMSE": 3326.8028,
+    "FAC2": 0.0219
+  },
+  "fast_simulator_no_rise": {
+    "n": 49804,
+    "pearson_r": -0.0025,
+    "pearson_p": 0.5798236458754351,
+    "spearman_r": 0.1543,
+    "mae_ug_m3": 257.7512,
+    "median_predicted_over_observed_ratio": 0.0,
+    "mean_observed_ug_m3": 22.531,
+    "mean_predicted_ug_m3": 243.474,
+    "FB": -1.6612,
+    "NMSE": 3206.7791,
+    "FAC2": 0.0208
+  },
+  "aermod_official": {
+    "n": 49804,
+    "pearson_r": 0.1947,
+    "pearson_p": 0.0,
+    "spearman_r": 0.2194,
+    "mae_ug_m3": 22.4659,
+    "median_predicted_over_observed_ratio": 0.0,
+    "mean_observed_ug_m3": 22.531,
+    "mean_predicted_ug_m3": 4.422,
+    "FB": 1.3438,
+    "NMSE": 30.0601,
+    "FAC2": 0.0366
+  }
+}

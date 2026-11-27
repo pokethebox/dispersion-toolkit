@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+# Downloaded data (rebuild with data/raw/*/download_*.py)
+data/raw/*/*
+!data/raw/*/*.py
+# Compiled EPA binaries and source (rebuild with the build scripts)
+simulators/aermod_build/*
+!simulators/aermod_build/build_aermod.sh
+simulators/aermet_build/*
+!simulators/aermet_build/build_aermet.sh
+benchmark/_prairie_grass_own_run/

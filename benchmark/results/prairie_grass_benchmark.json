@@ -1,0 +1,2142 @@
+{
+  "run_date": "2026-08-29T08:40:34.776405+00:00",
+  "ground_truth": "Project Prairie Grass, O'Neill NE 1956, EPA AERMOD evaluation database",
+  "fast_simulator": {
+    "n": 212,
+    "pearson_r": 0.8718,
+    "pearson_p": 0.0,
+    "spearman_r": 0.9416,
+    "mae_ug_m3": 41730.42,
+    "median_predicted_over_observed_ratio": 0.772
+  },
+  "aermod_official": {
+    "n": 212,
+    "pearson_r": 0.9753,
+    "pearson_p": 0.0,
+    "spearman_r": 0.9901,
+    "mae_ug_m3": 21114.78,
+    "median_predicted_over_observed_ratio": 0.88
+  },
+  "rows": [
+    {
+      "date": "1956-07-10",
+      "hour_LST": 14,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 92597.00000000001,
+      "fast_sim_ug_m3": 35305.68499937927,
+      "aermod_official_ug_m3": 81357.03125,
+      "wind_speed": 4.02,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-10",
+      "hour_LST": 14,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 21665.9,
+      "fast_sim_ug_m3": 10105.081292731737,
+      "aermod_official_ug_m3": 23745.30664,
+      "wind_speed": 4.02,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-10",
+      "hour_LST": 14,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 4225.3,
+      "fast_sim_ug_m3": 2903.678544454497,
+      "aermod_official_ug_m3": 6570.71436,
+      "wind_speed": 4.02,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-10",
+      "hour_LST": 14,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 684.139,
+      "fast_sim_ug_m3": 837.1423472630073,
+      "aermod_official_ug_m3": 1718.16907,
+      "wind_speed": 4.02,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-10",
+      "hour_LST": 14,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 73.6281,
+      "fast_sim_ug_m3": 241.81517028538553,
+      "aermod_official_ug_m3": 443.4718,
+      "wind_speed": 4.02,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-10",
+      "hour_LST": 17,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 396284.99999999994,
+      "fast_sim_ug_m3": 81910.58284219989,
+      "aermod_official_ug_m3": 198351.76562,
+      "wind_speed": 4.06,
+      "stability": "B"
+    },
+    {
+      "date": "1956-07-10",
+      "hour_LST": 17,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 106587.0,
+      "fast_sim_ug_m3": 23376.845066973066,
+      "aermod_official_ug_m3": 57248.23828,
+      "wind_speed": 4.06,
+      "stability": "B"
+    },
+    {
+      "date": "1956-07-10",
+      "hour_LST": 17,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 23777.1,
+      "fast_sim_ug_m3": 6690.404728664375,
+      "aermod_official_ug_m3": 15895.47559,
+      "wind_speed": 4.06,
+      "stability": "B"
+    },
+    {
+      "date": "1956-07-10",
+      "hour_LST": 17,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 3780.6499999999996,
+      "fast_sim_ug_m3": 1922.6529665362652,
+      "aermod_official_ug_m3": 4318.19141,
+      "wind_speed": 4.06,
+      "stability": "B"
+    },
+    {
+      "date": "1956-07-10",
+      "hour_LST": 17,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 671.4069999999999,
+      "fast_sim_ug_m3": 557.0973019695929,
+      "aermod_official_ug_m3": 1150.80505,
+      "wind_speed": 4.06,
+      "stability": "B"
+    },
+    {
+      "date": "1956-07-11",
+      "hour_LST": 10,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 185840.0,
+      "fast_sim_ug_m3": 54968.13964007773,
+      "aermod_official_ug_m3": 148701.23438,
+      "wind_speed": 6.11,
+      "stability": "B"
+    },
+    {
+      "date": "1956-07-11",
+      "hour_LST": 10,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 52716.00000000001,
+      "fast_sim_ug_m3": 15686.405533190284,
+      "aermod_official_ug_m3": 44953.83203,
+      "wind_speed": 6.11,
+      "stability": "B"
+    },
+    {
+      "date": "1956-07-11",
+      "hour_LST": 10,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 13064.000000000002,
+      "fast_sim_ug_m3": 4489.5243470606265,
+      "aermod_official_ug_m3": 12975.88379,
+      "wind_speed": 6.11,
+      "stability": "B"
+    },
+    {
+      "date": "1956-07-11",
+      "hour_LST": 10,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 2695.6000000000004,
+      "fast_sim_ug_m3": 1290.1948697391479,
+      "aermod_official_ug_m3": 3611.75171,
+      "wind_speed": 6.11,
+      "stability": "B"
+    },
+    {
+      "date": "1956-07-11",
+      "hour_LST": 10,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 483.92,
+      "fast_sim_ug_m3": 373.8444662447439,
+      "aermod_official_ug_m3": 1001.24463,
+      "wind_speed": 6.11,
+      "stability": "B"
+    },
+    {
+      "date": "1956-07-11",
+      "hour_LST": 12,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 170385.0,
+      "fast_sim_ug_m3": 35047.38797332182,
+      "aermod_official_ug_m3": 122733.57812,
+      "wind_speed": 4.15,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-11",
+      "hour_LST": 12,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 40524.0,
+      "fast_sim_ug_m3": 10027.057563850238,
+      "aermod_official_ug_m3": 35825.01172,
+      "wind_speed": 4.15,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-11",
+      "hour_LST": 12,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 10499.400000000001,
+      "fast_sim_ug_m3": 2881.6011569244456,
+      "aermod_official_ug_m3": 9884.2627,
+      "wind_speed": 4.15,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-11",
+      "hour_LST": 12,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 2486.7,
+      "fast_sim_ug_m3": 830.7494428661936,
+      "aermod_official_ug_m3": 2618.17676,
+      "wind_speed": 4.15,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-11",
+      "hour_LST": 12,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 158.412,
+      "fast_sim_ug_m3": 239.97576555855795,
+      "aermod_official_ug_m3": 697.70905,
+      "wind_speed": 4.15,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-22",
+      "hour_LST": 20,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 124644.00000000001,
+      "fast_sim_ug_m3": 177568.5828075529,
+      "aermod_official_ug_m3": 181708.625,
+      "wind_speed": 0.92,
+      "stability": "F"
+    },
+    {
+      "date": "1956-07-22",
+      "hour_LST": 20,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 98982.0,
+      "fast_sim_ug_m3": 50744.40449031457,
+      "aermod_official_ug_m3": 73098.11719,
+      "wind_speed": 0.92,
+      "stability": "F"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 8,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 388685.0,
+      "fast_sim_ug_m3": 51930.47254541628,
+      "aermod_official_ug_m3": 266209.0,
+      "wind_speed": 2.9,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 8,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 103140.0,
+      "fast_sim_ug_m3": 14855.451301234189,
+      "aermod_official_ug_m3": 78494.57031,
+      "wind_speed": 2.9,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 8,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 20628.0,
+      "fast_sim_ug_m3": 4267.542880906289,
+      "aermod_official_ug_m3": 21556.85352,
+      "wind_speed": 2.9,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 8,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 4536.25,
+      "fast_sim_ug_m3": 1229.878730524428,
+      "aermod_official_ug_m3": 5766.36279,
+      "wind_speed": 2.9,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 8,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 518.565,
+      "fast_sim_ug_m3": 287.0085395242023,
+      "aermod_official_ug_m3": 1771.33618,
+      "wind_speed": 2.9,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 10,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 174840.0,
+      "fast_sim_ug_m3": 49608.00792493139,
+      "aermod_official_ug_m3": 134467.45312,
+      "wind_speed": 2.96,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 10,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 33015.0,
+      "fast_sim_ug_m3": 14195.263750781252,
+      "aermod_official_ug_m3": 35884.63281,
+      "wind_speed": 2.96,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 10,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 6007.8,
+      "fast_sim_ug_m3": 4079.471076228644,
+      "aermod_official_ug_m3": 8821.58203,
+      "wind_speed": 2.96,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 10,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 592.4100000000001,
+      "fast_sim_ug_m3": 1176.1555697357526,
+      "aermod_official_ug_m3": 2133.38525,
+      "wind_speed": 2.96,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 10,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 47.522999999999996,
+      "fast_sim_ug_m3": 339.7349997855897,
+      "aermod_official_ug_m3": 613.13458,
+      "wind_speed": 2.96,
+      "stability": "A"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 20,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 610200.0000000001,
+      "fast_sim_ug_m3": 610985.5517747982,
+      "aermod_official_ug_m3": 538142.8125,
+      "wind_speed": 2.87,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 20,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 255380.0,
+      "fast_sim_ug_m3": 219825.04801971195,
+      "aermod_official_ug_m3": 215125.03125,
+      "wind_speed": 2.87,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 20,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 80230.0,
+      "fast_sim_ug_m3": 64622.25147550092,
+      "aermod_official_ug_m3": 79586.67188,
+      "wind_speed": 2.87,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 20,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 24747.0,
+      "fast_sim_ug_m3": 18465.48928553126,
+      "aermod_official_ug_m3": 29517.33594,
+      "wind_speed": 2.87,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 20,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 9040.000000000002,
+      "fast_sim_ug_m3": 5282.61866954756,
+      "aermod_official_ug_m3": 11113.36621,
+      "wind_speed": 2.87,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 22,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 604800.0,
+      "fast_sim_ug_m3": 487093.23304612,
+      "aermod_official_ug_m3": 638841.0,
+      "wind_speed": 2.68,
+      "stability": "F"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 22,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 249408.0,
+      "fast_sim_ug_m3": 539290.6640078881,
+      "aermod_official_ug_m3": 273451.5,
+      "wind_speed": 2.68,
+      "stability": "F"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 22,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 92160.0,
+      "fast_sim_ug_m3": 195301.1781401978,
+      "aermod_official_ug_m3": 105953.51562,
+      "wind_speed": 2.68,
+      "stability": "F"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 22,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 30700.800000000003,
+      "fast_sim_ug_m3": 57462.76403677313,
+      "aermod_official_ug_m3": 40383.51562,
+      "wind_speed": 2.68,
+      "stability": "F"
+    },
+    {
+      "date": "1956-07-23",
+      "hour_LST": 22,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 13593.599999999999,
+      "fast_sim_ug_m3": 16422.18664376534,
+      "aermod_official_ug_m3": 15430.95703,
+      "wind_speed": 2.68,
+      "stability": "F"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 11,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 202581.99999999997,
+      "fast_sim_ug_m3": 69921.27316638455,
+      "aermod_official_ug_m3": 167917.92188,
+      "wind_speed": 5.33,
+      "stability": "B"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 11,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 51001.8,
+      "fast_sim_ug_m3": 19963.28833338806,
+      "aermod_official_ug_m3": 50850.30469,
+      "wind_speed": 5.33,
+      "stability": "B"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 11,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 12216.0,
+      "fast_sim_ug_m3": 5717.355055950011,
+      "aermod_official_ug_m3": 14986.84375,
+      "wind_speed": 5.33,
+      "stability": "B"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 11,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 1913.84,
+      "fast_sim_ug_m3": 1644.130586182127,
+      "aermod_official_ug_m3": 4235.41943,
+      "wind_speed": 5.33,
+      "stability": "B"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 11,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 336.95799999999997,
+      "fast_sim_ug_m3": 474.20366798686837,
+      "aermod_official_ug_m3": 1154.53381,
+      "wind_speed": 5.33,
+      "stability": "B"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 14,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 156860.0,
+      "fast_sim_ug_m3": 98207.70014964094,
+      "aermod_official_ug_m3": 149859.1875,
+      "wind_speed": 8.26,
+      "stability": "C"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 14,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 48576.0,
+      "fast_sim_ug_m3": 28204.492149773243,
+      "aermod_official_ug_m3": 43593.53125,
+      "wind_speed": 8.26,
+      "stability": "C"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 14,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 14167.999999999998,
+      "fast_sim_ug_m3": 8056.096615296552,
+      "aermod_official_ug_m3": 12866.12012,
+      "wind_speed": 8.26,
+      "stability": "C"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 14,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 3005.64,
+      "fast_sim_ug_m3": 2310.5728794558945,
+      "aermod_official_ug_m3": 3715.76001,
+      "wind_speed": 8.26,
+      "stability": "C"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 14,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 712.4480000000001,
+      "fast_sim_ug_m3": 665.2337266929894,
+      "aermod_official_ug_m3": 1045.1366,
+      "wind_speed": 8.26,
+      "stability": "C"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 22,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 269261.0,
+      "fast_sim_ug_m3": 290965.8698742899,
+      "aermod_official_ug_m3": 185960.40625,
+      "wind_speed": 5.31,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 22,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 93656.0,
+      "fast_sim_ug_m3": 104334.41748826041,
+      "aermod_official_ug_m3": 64212.17969,
+      "wind_speed": 5.31,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 22,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 27842.299999999996,
+      "fast_sim_ug_m3": 30542.92833166083,
+      "aermod_official_ug_m3": 20974.53516,
+      "wind_speed": 5.31,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 22,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 8602.1,
+      "fast_sim_ug_m3": 8685.658464110913,
+      "aermod_official_ug_m3": 7040.30811,
+      "wind_speed": 5.31,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 22,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 3033.64,
+      "fast_sim_ug_m3": 2572.161801255178,
+      "aermod_official_ug_m3": 2604.44751,
+      "wind_speed": 5.31,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 24,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 221671.99999999997,
+      "fast_sim_ug_m3": 235064.2627088359,
+      "aermod_official_ug_m3": 160468.57812,
+      "wind_speed": 6.39,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 24,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 80344.0,
+      "fast_sim_ug_m3": 84584.93254743017,
+      "aermod_official_ug_m3": 53935.51172,
+      "wind_speed": 6.39,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 24,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 26329.6,
+      "fast_sim_ug_m3": 24862.756161346522,
+      "aermod_official_ug_m3": 17229.66211,
+      "wind_speed": 6.39,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 24,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 8276.4,
+      "fast_sim_ug_m3": 7104.771543881058,
+      "aermod_official_ug_m3": 5710.69971,
+      "wind_speed": 6.39,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-25",
+      "hour_LST": 24,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 2357.0799999999995,
+      "fast_sim_ug_m3": 2032.4468541745273,
+      "aermod_official_ug_m3": 1992.6217,
+      "wind_speed": 6.39,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-29",
+      "hour_LST": 21,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 167280.99999999997,
+      "fast_sim_ug_m3": 236343.07236393535,
+      "aermod_official_ug_m3": 137315.40625,
+      "wind_speed": 5.37,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-29",
+      "hour_LST": 21,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 58078.0,
+      "fast_sim_ug_m3": 85060.02694453693,
+      "aermod_official_ug_m3": 47195.25781,
+      "wind_speed": 5.37,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-29",
+      "hour_LST": 21,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 18118.699999999997,
+      "fast_sim_ug_m3": 24999.7062198523,
+      "aermod_official_ug_m3": 15425.9502,
+      "wind_speed": 5.37,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-29",
+      "hour_LST": 21,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 5930.5,
+      "fast_sim_ug_m3": 7144.1211768858875,
+      "aermod_official_ug_m3": 5207.94971,
+      "wind_speed": 5.37,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-29",
+      "hour_LST": 21,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 1963.2,
+      "fast_sim_ug_m3": 2043.7489505008166,
+      "aermod_official_ug_m3": 1839.90149,
+      "wind_speed": 5.37,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-29",
+      "hour_LST": 23,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 148320.0,
+      "fast_sim_ug_m3": 245418.25438859875,
+      "aermod_official_ug_m3": 145682.92188,
+      "wind_speed": 5.21,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-29",
+      "hour_LST": 23,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 48204.00000000001,
+      "fast_sim_ug_m3": 88311.30569771821,
+      "aermod_official_ug_m3": 49438.15625,
+      "wind_speed": 5.21,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-29",
+      "hour_LST": 23,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 15985.600000000002,
+      "fast_sim_ug_m3": 25956.574375061755,
+      "aermod_official_ug_m3": 15941.07617,
+      "wind_speed": 5.21,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-29",
+      "hour_LST": 23,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 5191.2,
+      "fast_sim_ug_m3": 7417.6172603890855,
+      "aermod_official_ug_m3": 5303.50049,
+      "wind_speed": 5.21,
+      "stability": "E"
+    },
+    {
+      "date": "1956-07-29",
+      "hour_LST": 23,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 1804.5600000000002,
+      "fast_sim_ug_m3": 2121.976184658298,
+      "aermod_official_ug_m3": 1848.94031,
+      "wind_speed": 5.21,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-01",
+      "hour_LST": 13,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 286962.0,
+      "fast_sim_ug_m3": 64467.45619917235,
+      "aermod_official_ug_m3": 149443.46875,
+      "wind_speed": 2.48,
+      "stability": "A"
+    },
+    {
+      "date": "1956-08-01",
+      "hour_LST": 13,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 38532.00000000001,
+      "fast_sim_ug_m3": 18442.56635427113,
+      "aermod_official_ug_m3": 42733.30078,
+      "wind_speed": 2.48,
+      "stability": "A"
+    },
+    {
+      "date": "1956-08-01",
+      "hour_LST": 13,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 6033.300000000001,
+      "fast_sim_ug_m3": 5298.678208190942,
+      "aermod_official_ug_m3": 11243.38281,
+      "wind_speed": 2.48,
+      "stability": "A"
+    },
+    {
+      "date": "1956-08-01",
+      "hour_LST": 13,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 1368.8999999999999,
+      "fast_sim_ug_m3": 1526.9941451424995,
+      "aermod_official_ug_m3": 2911.95703,
+      "wind_speed": 2.48,
+      "stability": "A"
+    },
+    {
+      "date": "1956-08-01",
+      "hour_LST": 13,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 215.982,
+      "fast_sim_ug_m3": 442.1230274061923,
+      "aermod_official_ug_m3": 750.25208,
+      "wind_speed": 2.48,
+      "stability": "A"
+    },
+    {
+      "date": "1956-08-02",
+      "hour_LST": 24,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 483720.0,
+      "fast_sim_ug_m3": 424017.9788028456,
+      "aermod_official_ug_m3": 520909.59375,
+      "wind_speed": 2.12,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-02",
+      "hour_LST": 24,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 191820.00000000003,
+      "fast_sim_ug_m3": 465702.23226515396,
+      "aermod_official_ug_m3": 228598.17188,
+      "wind_speed": 2.12,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-02",
+      "hour_LST": 24,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 57546.0,
+      "fast_sim_ug_m3": 167106.8138836571,
+      "aermod_official_ug_m3": 88628.85156,
+      "wind_speed": 2.12,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-02",
+      "hour_LST": 24,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 20683.2,
+      "fast_sim_ug_m3": 48636.62929082715,
+      "aermod_official_ug_m3": 33101.26562,
+      "wind_speed": 2.12,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-02",
+      "hour_LST": 24,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 8381.7,
+      "fast_sim_ug_m3": 15029.1969222477,
+      "aermod_official_ug_m3": 13982.20801,
+      "wind_speed": 2.12,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-03",
+      "hour_LST": 2,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 227005.0,
+      "fast_sim_ug_m3": 276678.4961210039,
+      "aermod_official_ug_m3": 254839.78125,
+      "wind_speed": 3.4,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-03",
+      "hour_LST": 2,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 85905.0,
+      "fast_sim_ug_m3": 306290.5694283712,
+      "aermod_official_ug_m3": 107939.72656,
+      "wind_speed": 3.4,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-03",
+      "hour_LST": 2,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 26767.5,
+      "fast_sim_ug_m3": 110911.52826621462,
+      "aermod_official_ug_m3": 41292.34375,
+      "wind_speed": 3.4,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-03",
+      "hour_LST": 2,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 8922.5,
+      "fast_sim_ug_m3": 32634.025764131613,
+      "aermod_official_ug_m3": 15605.31445,
+      "wind_speed": 3.4,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-03",
+      "hour_LST": 2,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 2523.2000000000003,
+      "fast_sim_ug_m3": 9326.214813326496,
+      "aermod_official_ug_m3": 5935.04004,
+      "wind_speed": 3.4,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-06",
+      "hour_LST": 20,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 264960.0,
+      "fast_sim_ug_m3": 235115.93251703528,
+      "aermod_official_ug_m3": 140994.42188,
+      "wind_speed": 1.6,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-06",
+      "hour_LST": 20,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 111366.0,
+      "fast_sim_ug_m3": 69180.67646851542,
+      "aermod_official_ug_m3": 55982.01953,
+      "wind_speed": 1.6,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-06",
+      "hour_LST": 20,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 54647.99999999999,
+      "fast_sim_ug_m3": 19770.49554532303,
+      "aermod_official_ug_m3": 21748.23828,
+      "wind_speed": 1.6,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-07",
+      "hour_LST": 13,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 194135.00000000003,
+      "fast_sim_ug_m3": 109340.53303693973,
+      "aermod_official_ug_m3": 140641.85938,
+      "wind_speed": 6.9,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-07",
+      "hour_LST": 13,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 59755.70000000001,
+      "fast_sim_ug_m3": 31359.830829136783,
+      "aermod_official_ug_m3": 41709.88672,
+      "wind_speed": 6.9,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-07",
+      "hour_LST": 13,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 17803.6,
+      "fast_sim_ug_m3": 8946.747584914974,
+      "aermod_official_ug_m3": 12526.22949,
+      "wind_speed": 6.9,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-07",
+      "hour_LST": 13,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 3674.36,
+      "fast_sim_ug_m3": 2562.364234223743,
+      "aermod_official_ug_m3": 3670.69263,
+      "wind_speed": 6.9,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-07",
+      "hour_LST": 13,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 688.469,
+      "fast_sim_ug_m3": 745.2069886220455,
+      "aermod_official_ug_m3": 1073.93616,
+      "wind_speed": 6.9,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-07",
+      "hour_LST": 15,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 187008.0,
+      "fast_sim_ug_m3": 92301.2768185082,
+      "aermod_official_ug_m3": 169148.54688,
+      "wind_speed": 8.46,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-07",
+      "hour_LST": 15,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 63894.4,
+      "fast_sim_ug_m3": 26502.59501321269,
+      "aermod_official_ug_m3": 48978.11719,
+      "wind_speed": 8.46,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-07",
+      "hour_LST": 15,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 17824.2,
+      "fast_sim_ug_m3": 7570.126724493663,
+      "aermod_official_ug_m3": 14458.45703,
+      "wind_speed": 8.46,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-07",
+      "hour_LST": 15,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 4636.24,
+      "fast_sim_ug_m3": 2171.191795791215,
+      "aermod_official_ug_m3": 4171.86572,
+      "wind_speed": 8.46,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-07",
+      "hour_LST": 15,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 1178.54,
+      "fast_sim_ug_m3": 625.116677466718,
+      "aermod_official_ug_m3": 1183.81042,
+      "wind_speed": 8.46,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-11",
+      "hour_LST": 23,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 796000.0,
+      "fast_sim_ug_m3": 661838.3097848962,
+      "aermod_official_ug_m3": 832487.0625,
+      "wind_speed": 1.37,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-11",
+      "hour_LST": 23,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 520000.0,
+      "fast_sim_ug_m3": 732626.4593901994,
+      "aermod_official_ug_m3": 503227.03125,
+      "wind_speed": 1.37,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-11",
+      "hour_LST": 23,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 192799.99999999997,
+      "fast_sim_ug_m3": 265304.0754637516,
+      "aermod_official_ug_m3": 233913.84375,
+      "wind_speed": 1.37,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-11",
+      "hour_LST": 23,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 60800.00000000001,
+      "fast_sim_ug_m3": 78061.75586412169,
+      "aermod_official_ug_m3": 97108.6875,
+      "wind_speed": 1.37,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-11",
+      "hour_LST": 23,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 37040.0,
+      "fast_sim_ug_m3": 22308.63853170444,
+      "aermod_official_ug_m3": 38554.01172,
+      "wind_speed": 1.37,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-12",
+      "hour_LST": 3,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 221649.99999999997,
+      "fast_sim_ug_m3": 312652.23154124897,
+      "aermod_official_ug_m3": 206020.65625,
+      "wind_speed": 4.0,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-12",
+      "hour_LST": 3,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 77376.0,
+      "fast_sim_ug_m3": 112500.13052405286,
+      "aermod_official_ug_m3": 75965.54688,
+      "wind_speed": 4.0,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-12",
+      "hour_LST": 3,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 22205.299999999996,
+      "fast_sim_ug_m3": 33071.615648276165,
+      "aermod_official_ug_m3": 26456.55664,
+      "wind_speed": 4.0,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-12",
+      "hour_LST": 3,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 7254.0,
+      "fast_sim_ug_m3": 9450.106333013351,
+      "aermod_official_ug_m3": 9415.66016,
+      "wind_speed": 4.0,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-12",
+      "hour_LST": 3,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 2039.1799999999998,
+      "fast_sim_ug_m3": 2703.4885573408296,
+      "aermod_official_ug_m3": 3456.78369,
+      "wind_speed": 4.0,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-12",
+      "hour_LST": 5,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 352758.0,
+      "fast_sim_ug_m3": 372436.32881264045,
+      "aermod_official_ug_m3": 318712.65625,
+      "wind_speed": 3.7,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-12",
+      "hour_LST": 5,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 151636.0,
+      "fast_sim_ug_m3": 133552.35040122698,
+      "aermod_official_ug_m3": 113296.82031,
+      "wind_speed": 3.7,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-12",
+      "hour_LST": 5,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 50394.0,
+      "fast_sim_ug_m3": 39096.634804953595,
+      "aermod_official_ug_m3": 38205.70312,
+      "wind_speed": 3.7,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-12",
+      "hour_LST": 5,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 18341.6,
+      "fast_sim_ug_m3": 11118.863004492394,
+      "aermod_official_ug_m3": 13135.15332,
+      "wind_speed": 3.7,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-12",
+      "hour_LST": 5,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 6310.599999999999,
+      "fast_sim_ug_m3": 3292.5734989647617,
+      "aermod_official_ug_m3": 5191.22119,
+      "wind_speed": 3.7,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-14",
+      "hour_LST": 3,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 434909.99999999994,
+      "fast_sim_ug_m3": 272113.28423806163,
+      "aermod_official_ug_m3": 369324.34375,
+      "wind_speed": 3.16,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-14",
+      "hour_LST": 3,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 183141.0,
+      "fast_sim_ug_m3": 298971.1627783787,
+      "aermod_official_ug_m3": 148800.40625,
+      "wind_speed": 3.16,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-14",
+      "hour_LST": 3,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 65037.0,
+      "fast_sim_ug_m3": 107249.81826035827,
+      "aermod_official_ug_m3": 54770.28125,
+      "wind_speed": 3.16,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-14",
+      "hour_LST": 3,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 23740.5,
+      "fast_sim_ug_m3": 31222.893638818765,
+      "aermod_official_ug_m3": 19899.35352,
+      "wind_speed": 3.16,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-14",
+      "hour_LST": 3,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 9536.1,
+      "fast_sim_ug_m3": 9647.643008210081,
+      "aermod_official_ug_m3": 8279.21973,
+      "wind_speed": 3.16,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-14",
+      "hour_LST": 5,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 265080.0,
+      "fast_sim_ug_m3": 324837.6777228842,
+      "aermod_official_ug_m3": 216981.0,
+      "wind_speed": 5.27,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-14",
+      "hour_LST": 5,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 97008.0,
+      "fast_sim_ug_m3": 116483.89805869847,
+      "aermod_official_ug_m3": 76934.49219,
+      "wind_speed": 5.27,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-14",
+      "hour_LST": 5,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 30230.4,
+      "fast_sim_ug_m3": 34099.94964054587,
+      "aermod_official_ug_m3": 25760.77539,
+      "wind_speed": 5.27,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-14",
+      "hour_LST": 5,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 7557.6,
+      "fast_sim_ug_m3": 9697.833852065436,
+      "aermod_official_ug_m3": 8839.87305,
+      "wind_speed": 5.27,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-14",
+      "hour_LST": 5,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 2064.2400000000002,
+      "fast_sim_ug_m3": 2871.792303393391,
+      "aermod_official_ug_m3": 3333.32031,
+      "wind_speed": 5.27,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 12,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 226779.99999999997,
+      "fast_sim_ug_m3": 77111.46011475373,
+      "aermod_official_ug_m3": 175724.76562,
+      "wind_speed": 4.68,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 12,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 52356.6,
+      "fast_sim_ug_m3": 22024.667746353432,
+      "aermod_official_ug_m3": 52833.73828,
+      "wind_speed": 4.68,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 12,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 14691.399999999998,
+      "fast_sim_ug_m3": 6306.621516507437,
+      "aermod_official_ug_m3": 14938.23242,
+      "wind_speed": 4.68,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 12,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 2287.52,
+      "fast_sim_ug_m3": 1813.6102558839477,
+      "aermod_official_ug_m3": 4091.40894,
+      "wind_speed": 4.68,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 12,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 469.336,
+      "fast_sim_ug_m3": 523.0793066394908,
+      "aermod_official_ug_m3": 1106.9541,
+      "wind_speed": 4.68,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 14,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 174211.0,
+      "fast_sim_ug_m3": 68379.18167147275,
+      "aermod_official_ug_m3": 121937.23438,
+      "wind_speed": 5.39,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 14,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 45818.5,
+      "fast_sim_ug_m3": 19531.016549965578,
+      "aermod_official_ug_m3": 36431.12891,
+      "wind_speed": 5.39,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 14,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 13090.999999999998,
+      "fast_sim_ug_m3": 5592.408050002927,
+      "aermod_official_ug_m3": 10200.94922,
+      "wind_speed": 5.39,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 14,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 2648.41,
+      "fast_sim_ug_m3": 1608.2516219163933,
+      "aermod_official_ug_m3": 2810.90454,
+      "wind_speed": 5.39,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 14,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 536.731,
+      "fast_sim_ug_m3": 463.8479475998921,
+      "aermod_official_ug_m3": 752.83777,
+      "wind_speed": 5.39,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 17,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 332640.0,
+      "fast_sim_ug_m3": 151218.04907293737,
+      "aermod_official_ug_m3": 275370.59375,
+      "wind_speed": 5.31,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 17,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 104832.0,
+      "fast_sim_ug_m3": 43372.46401661802,
+      "aermod_official_ug_m3": 78843.02344,
+      "wind_speed": 5.31,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 17,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 36388.799999999996,
+      "fast_sim_ug_m3": 12374.78096677774,
+      "aermod_official_ug_m3": 23015.46875,
+      "wind_speed": 5.31,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 17,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 7771.68,
+      "fast_sim_ug_m3": 3544.0346458301856,
+      "aermod_official_ug_m3": 6532.62598,
+      "wind_speed": 5.31,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 17,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 2590.56,
+      "fast_sim_ug_m3": 1030.7151908561505,
+      "aermod_official_ug_m3": 1913.03015,
+      "wind_speed": 5.31,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 19,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 518440.0,
+      "fast_sim_ug_m3": 636637.2941688353,
+      "aermod_official_ug_m3": 374283.6875,
+      "wind_speed": 4.86,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 19,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 184445.00000000003,
+      "fast_sim_ug_m3": 229084.29507943898,
+      "aermod_official_ug_m3": 136438.03125,
+      "wind_speed": 4.86,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 19,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 55931.700000000004,
+      "fast_sim_ug_m3": 67337.46068164574,
+      "aermod_official_ug_m3": 46804.07031,
+      "wind_speed": 4.86,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 19,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 19242.100000000002,
+      "fast_sim_ug_m3": 19242.325271129437,
+      "aermod_official_ug_m3": 16444.63477,
+      "wind_speed": 4.86,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-15",
+      "hour_LST": 19,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 5822.4800000000005,
+      "fast_sim_ug_m3": 5504.736554050621,
+      "aermod_official_ug_m3": 5983.80322,
+      "wind_speed": 4.86,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 9,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 215486.99999999997,
+      "fast_sim_ug_m3": 120019.82263298286,
+      "aermod_official_ug_m3": 193535.03125,
+      "wind_speed": 6.91,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 9,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 62980.49999999999,
+      "fast_sim_ug_m3": 34422.74543002071,
+      "aermod_official_ug_m3": 56721.58203,
+      "wind_speed": 6.91,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 9,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 16239.6,
+      "fast_sim_ug_m3": 9820.576399794883,
+      "aermod_official_ug_m3": 16679.93359,
+      "wind_speed": 6.91,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 9,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 4497.119999999999,
+      "fast_sim_ug_m3": 2812.6303427543644,
+      "aermod_official_ug_m3": 4925.03564,
+      "wind_speed": 6.91,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 9,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 1259.6099999999997,
+      "fast_sim_ug_m3": 817.9913533900627,
+      "aermod_official_ug_m3": 1476.75281,
+      "wind_speed": 6.91,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 11,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 202980.0,
+      "fast_sim_ug_m3": 61737.74363935413,
+      "aermod_official_ug_m3": 148746.0,
+      "wind_speed": 6.03,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 11,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 63444.0,
+      "fast_sim_ug_m3": 17623.00308003395,
+      "aermod_official_ug_m3": 45276.75391,
+      "wind_speed": 6.03,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 11,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 17544.0,
+      "fast_sim_ug_m3": 5043.604319085379,
+      "aermod_official_ug_m3": 13042.39355,
+      "wind_speed": 6.03,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 11,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 3090.6000000000004,
+      "fast_sim_ug_m3": 1449.3897064738615,
+      "aermod_official_ug_m3": 3657.52612,
+      "wind_speed": 6.03,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 11,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 535.5,
+      "fast_sim_ug_m3": 419.969327639717,
+      "aermod_official_ug_m3": 1016.78076,
+      "wind_speed": 6.03,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 14,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 223076.0,
+      "fast_sim_ug_m3": 61924.84761346037,
+      "aermod_official_ug_m3": 161260.09375,
+      "wind_speed": 6.06,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 14,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 71651.59999999999,
+      "fast_sim_ug_m3": 17671.37592537871,
+      "aermod_official_ug_m3": 48694.72266,
+      "wind_speed": 6.06,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 14,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 17064.8,
+      "fast_sim_ug_m3": 5058.011085490096,
+      "aermod_official_ug_m3": 13718.01172,
+      "wind_speed": 6.06,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 14,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 3526.04,
+      "fast_sim_ug_m3": 1453.5617920900374,
+      "aermod_official_ug_m3": 3746.14331,
+      "wind_speed": 6.06,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 14,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 552.036,
+      "fast_sim_ug_m3": 421.17415741049535,
+      "aermod_official_ug_m3": 1029.06592,
+      "wind_speed": 6.06,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 15,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 256000.0,
+      "fast_sim_ug_m3": 60652.92822336395,
+      "aermod_official_ug_m3": 150680.875,
+      "wind_speed": 6.18,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 15,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 67481.6,
+      "fast_sim_ug_m3": 17320.12767946112,
+      "aermod_official_ug_m3": 44211.90625,
+      "wind_speed": 6.18,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 15,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 17100.8,
+      "fast_sim_ug_m3": 4959.934387683161,
+      "aermod_official_ug_m3": 12274.38184,
+      "wind_speed": 6.18,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 15,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 2703.36,
+      "fast_sim_ug_m3": 1426.3402244339745,
+      "aermod_official_ug_m3": 3413.20898,
+      "wind_speed": 6.18,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-21",
+      "hour_LST": 15,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 405.5040000000001,
+      "fast_sim_ug_m3": 411.38549198216555,
+      "aermod_official_ug_m3": 935.02863,
+      "wind_speed": 6.18,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-24",
+      "hour_LST": 20,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 913040.0000000001,
+      "fast_sim_ug_m3": 624132.5533094124,
+      "aermod_official_ug_m3": 720516.9375,
+      "wind_speed": 1.56,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-24",
+      "hour_LST": 20,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 519800.00000000006,
+      "fast_sim_ug_m3": 686131.8939436291,
+      "aermod_official_ug_m3": 325982.71875,
+      "wind_speed": 1.56,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-24",
+      "hour_LST": 20,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 223740.00000000003,
+      "fast_sim_ug_m3": 246126.08629779852,
+      "aermod_official_ug_m3": 129022.60938,
+      "wind_speed": 1.56,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-24",
+      "hour_LST": 20,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 81812.00000000001,
+      "fast_sim_ug_m3": 71646.19419647608,
+      "aermod_official_ug_m3": 48542.35938,
+      "wind_speed": 1.56,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-24",
+      "hour_LST": 20,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 32815.200000000004,
+      "fast_sim_ug_m3": 22138.504297593725,
+      "aermod_official_ug_m3": 21112.71094,
+      "wind_speed": 1.56,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-24",
+      "hour_LST": 22,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 413602.0,
+      "fast_sim_ug_m3": 275149.5452626348,
+      "aermod_official_ug_m3": 326399.375,
+      "wind_speed": 3.4,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-24",
+      "hour_LST": 22,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 164052.0,
+      "fast_sim_ug_m3": 302206.65344665333,
+      "aermod_official_ug_m3": 131735.70312,
+      "wind_speed": 3.4,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-24",
+      "hour_LST": 22,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 59458.0,
+      "fast_sim_ug_m3": 108423.18628646848,
+      "aermod_official_ug_m3": 48548.08203,
+      "wind_speed": 3.4,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-24",
+      "hour_LST": 22,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 21613.2,
+      "fast_sim_ug_m3": 31564.358229642963,
+      "aermod_official_ug_m3": 17714.16992,
+      "wind_speed": 3.4,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-24",
+      "hour_LST": 22,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 9244.199999999999,
+      "fast_sim_ug_m3": 9753.213246760528,
+      "aermod_official_ug_m3": 7193.40869,
+      "wind_speed": 3.4,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 1,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 207927.0,
+      "fast_sim_ug_m3": 265976.73906215566,
+      "aermod_official_ug_m3": 194492.25,
+      "wind_speed": 5.17,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 1,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 81539.99999999999,
+      "fast_sim_ug_m3": 95369.49025968843,
+      "aermod_official_ug_m3": 68274.67969,
+      "wind_speed": 5.17,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 1,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 26092.8,
+      "fast_sim_ug_m3": 27918.85630032383,
+      "aermod_official_ug_m3": 22650.67188,
+      "wind_speed": 5.17,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 1,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 7429.2,
+      "fast_sim_ug_m3": 7939.823219854554,
+      "aermod_official_ug_m3": 7709.16602,
+      "wind_speed": 5.17,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 1,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 2718.0,
+      "fast_sim_ug_m3": 2351.1817635155553,
+      "aermod_official_ug_m3": 2921.354,
+      "wind_speed": 5.17,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 2,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 304776.0,
+      "fast_sim_ug_m3": 343208.8226086539,
+      "aermod_official_ug_m3": 262084.375,
+      "wind_speed": 4.15,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 2,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 107865.0,
+      "fast_sim_ug_m3": 123521.08063375436,
+      "aermod_official_ug_m3": 98744.92188,
+      "wind_speed": 4.15,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 2,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 35572.5,
+      "fast_sim_ug_m3": 36303.66505545617,
+      "aermod_official_ug_m3": 34861.54297,
+      "wind_speed": 4.15,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 2,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 12347.099999999999,
+      "fast_sim_ug_m3": 10374.433204951036,
+      "aermod_official_ug_m3": 12531.19043,
+      "wind_speed": 4.15,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 2,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 4590.0,
+      "fast_sim_ug_m3": 2967.857970166983,
+      "aermod_official_ug_m3": 4631.01855,
+      "wind_speed": 4.15,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 17,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 256795.0,
+      "fast_sim_ug_m3": 125931.235836063,
+      "aermod_official_ug_m3": 209797.85938,
+      "wind_speed": 6.42,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 17,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 73892.0,
+      "fast_sim_ug_m3": 36124.61973455135,
+      "aermod_official_ug_m3": 60731.875,
+      "wind_speed": 6.42,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 17,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 26389.999999999996,
+      "fast_sim_ug_m3": 10306.151716311984,
+      "aermod_official_ug_m3": 17721.83008,
+      "wind_speed": 6.42,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 17,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 7764.75,
+      "fast_sim_ug_m3": 2951.6618680493384,
+      "aermod_official_ug_m3": 5101.15918,
+      "wind_speed": 6.42,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 17,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 1999.5500000000002,
+      "fast_sim_ug_m3": 858.426353567448,
+      "aermod_official_ug_m3": 1526.38416,
+      "wind_speed": 6.42,
+      "stability": "C"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 19,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 289170.0,
+      "fast_sim_ug_m3": 223030.11255211,
+      "aermod_official_ug_m3": 233409.375,
+      "wind_speed": 1.65,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 19,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 130005.00000000001,
+      "fast_sim_ug_m3": 65627.1923365513,
+      "aermod_official_ug_m3": 100122.42969,
+      "wind_speed": 1.65,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 19,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 53865.0,
+      "fast_sim_ug_m3": 18754.515809245855,
+      "aermod_official_ug_m3": 40289.22266,
+      "wind_speed": 1.65,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 22,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 699480.0,
+      "fast_sim_ug_m3": 450989.6165552817,
+      "aermod_official_ug_m3": 626688.0625,
+      "wind_speed": 2.02,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 22,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 506520.00000000006,
+      "fast_sim_ug_m3": 499374.2031185365,
+      "aermod_official_ug_m3": 347672.65625,
+      "wind_speed": 2.02,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 22,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 222306.00000000003,
+      "fast_sim_ug_m3": 180832.40554611981,
+      "aermod_official_ug_m3": 153692.73438,
+      "wind_speed": 2.02,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 22,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 94068.00000000001,
+      "fast_sim_ug_m3": 53207.43939691895,
+      "aermod_official_ug_m3": 62269.875,
+      "wind_speed": 2.02,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-25",
+      "hour_LST": 22,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 36260.40000000001,
+      "fast_sim_ug_m3": 15206.046874624364,
+      "aermod_official_ug_m3": 24457.17383,
+      "wind_speed": 2.02,
+      "stability": "F"
+    },
+    {
+      "date": "1956-08-26",
+      "hour_LST": 1,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 286825.0,
+      "fast_sim_ug_m3": 295740.6924052979,
+      "aermod_official_ug_m3": 241059.875,
+      "wind_speed": 4.04,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-26",
+      "hour_LST": 1,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 110880.0,
+      "fast_sim_ug_m3": 106416.59141365443,
+      "aermod_official_ug_m3": 93243.92188,
+      "wind_speed": 4.04,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-26",
+      "hour_LST": 1,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 40424.99999999999,
+      "fast_sim_ug_m3": 31280.3227284922,
+      "aermod_official_ug_m3": 33612.51562,
+      "wind_speed": 4.04,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-26",
+      "hour_LST": 1,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 13898.5,
+      "fast_sim_ug_m3": 8938.651755917648,
+      "aermod_official_ug_m3": 12258.14258,
+      "wind_speed": 4.04,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-26",
+      "hour_LST": 1,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 5659.5,
+      "fast_sim_ug_m3": 2557.1756177743714,
+      "aermod_official_ug_m3": 4570.97461,
+      "wind_speed": 4.04,
+      "stability": "E"
+    },
+    {
+      "date": "1956-08-27",
+      "hour_LST": 11,
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 178675.0,
+      "fast_sim_ug_m3": 53392.8036564367,
+      "aermod_official_ug_m3": 139005.60938,
+      "wind_speed": 7.0,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-27",
+      "hour_LST": 11,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 51254.19999999999,
+      "fast_sim_ug_m3": 15246.849067703966,
+      "aermod_official_ug_m3": 41223.78125,
+      "wind_speed": 7.0,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-27",
+      "hour_LST": 11,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 15212.899999999998,
+      "fast_sim_ug_m3": 4366.154178073563,
+      "aermod_official_ug_m3": 12170.71387,
+      "wind_speed": 7.0,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-27",
+      "hour_LST": 11,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 3808.3299999999995,
+      "fast_sim_ug_m3": 1255.5853680111345,
+      "aermod_official_ug_m3": 3465.92188,
+      "wind_speed": 7.0,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-27",
+      "hour_LST": 11,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 873.9759999999999,
+      "fast_sim_ug_m3": 362.1281218260448,
+      "aermod_official_ug_m3": 949.95691,
+      "wind_speed": 7.0,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-27",
+      "hour_LST": 14,
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 104142.0,
+      "fast_sim_ug_m3": 23073.760041126832,
+      "aermod_official_ug_m3": 72708.0,
+      "wind_speed": 4.61,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-27",
+      "hour_LST": 14,
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 29404.8,
+      "fast_sim_ug_m3": 6603.662420867937,
+      "aermod_official_ug_m3": 20055.92383,
+      "wind_speed": 4.61,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-27",
+      "hour_LST": 14,
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 7106.159999999999,
+      "fast_sim_ug_m3": 1897.7254229611372,
+      "aermod_official_ug_m3": 5462.29932,
+      "wind_speed": 4.61,
+      "stability": "B"
+    },
+    {
+      "date": "1956-08-27",
+      "hour_LST": 14,
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 1848.0099999999998,
+      "fast_sim_ug_m3": 549.8744346544104,
+      "aermod_official_ug_m3": 1507.74854,
+      "wind_speed": 4.61,
+      "stability": "B"
+    }
+  ]
+}

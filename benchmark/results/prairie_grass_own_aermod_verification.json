@@ -1,0 +1,1287 @@
+{
+  "run_date": "2026-08-29T09:37:50.902836+00:00",
+  "aermet_version": "26135 (own build, current EPA source)",
+  "aermod_version": "26135 (own build, current EPA source)",
+  "result": {
+    "n": 212,
+    "pearson_r": 0.9227,
+    "pearson_p": 6.925215786392826e-89,
+    "spearman_r": 0.7755,
+    "mae_ug_m3": 31681.45,
+    "median_predicted_over_observed_ratio": 0.83
+  },
+  "rows": [
+    {
+      "date_str": "56071014",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 92597.00000000001,
+      "our_aermod_ug_m3": 68035.40195
+    },
+    {
+      "date_str": "56071014",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 21665.9,
+      "our_aermod_ug_m3": 19954.86228
+    },
+    {
+      "date_str": "56071014",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 4225.3,
+      "our_aermod_ug_m3": 5715.12378
+    },
+    {
+      "date_str": "56071014",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 684.139,
+      "our_aermod_ug_m3": 1563.52337
+    },
+    {
+      "date_str": "56071014",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 73.6281,
+      "our_aermod_ug_m3": 412.21967
+    },
+    {
+      "date_str": "56071017",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 396284.99999999994,
+      "our_aermod_ug_m3": 192716.46803
+    },
+    {
+      "date_str": "56071017",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 106587.0,
+      "our_aermod_ug_m3": 55773.60351
+    },
+    {
+      "date_str": "56071017",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 23777.1,
+      "our_aermod_ug_m3": 15588.39563
+    },
+    {
+      "date_str": "56071017",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 3780.6499999999996,
+      "our_aermod_ug_m3": 4291.77896
+    },
+    {
+      "date_str": "56071017",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 671.4069999999999,
+      "our_aermod_ug_m3": 1159.01564
+    },
+    {
+      "date_str": "56071110",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 185840.0,
+      "our_aermod_ug_m3": 144666.74917
+    },
+    {
+      "date_str": "56071110",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 52716.00000000001,
+      "our_aermod_ug_m3": 42638.68327
+    },
+    {
+      "date_str": "56071110",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 13064.000000000002,
+      "our_aermod_ug_m3": 12819.42828
+    },
+    {
+      "date_str": "56071110",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 2695.6000000000004,
+      "our_aermod_ug_m3": 3666.07363
+    },
+    {
+      "date_str": "56071110",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 483.92,
+      "our_aermod_ug_m3": 1037.53869
+    },
+    {
+      "date_str": "56071112",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 170385.0,
+      "our_aermod_ug_m3": 112652.31253
+    },
+    {
+      "date_str": "56071112",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 40524.0,
+      "our_aermod_ug_m3": 33303.6669
+    },
+    {
+      "date_str": "56071112",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 10499.400000000001,
+      "our_aermod_ug_m3": 9350.93832
+    },
+    {
+      "date_str": "56071112",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 2486.7,
+      "our_aermod_ug_m3": 2540.29356
+    },
+    {
+      "date_str": "56071112",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 158.412,
+      "our_aermod_ug_m3": 676.6599
+    },
+    {
+      "date_str": "56072220",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 124644.00000000001,
+      "our_aermod_ug_m3": 147990.07985
+    },
+    {
+      "date_str": "56072220",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 98982.0,
+      "our_aermod_ug_m3": 58425.42926
+    },
+    {
+      "date_str": "56072308",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 388685.0,
+      "our_aermod_ug_m3": 258040.07027
+    },
+    {
+      "date_str": "56072308",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 103140.0,
+      "our_aermod_ug_m3": 77349.54207
+    },
+    {
+      "date_str": "56072308",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 20628.0,
+      "our_aermod_ug_m3": 22629.15921
+    },
+    {
+      "date_str": "56072308",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 4536.25,
+      "our_aermod_ug_m3": 6277.02058
+    },
+    {
+      "date_str": "56072308",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 518.565,
+      "our_aermod_ug_m3": 1782.80543
+    },
+    {
+      "date_str": "56072310",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 174840.0,
+      "our_aermod_ug_m3": 120295.44821
+    },
+    {
+      "date_str": "56072310",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 33015.0,
+      "our_aermod_ug_m3": 32823.50338
+    },
+    {
+      "date_str": "56072310",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 6007.8,
+      "our_aermod_ug_m3": 8565.21162
+    },
+    {
+      "date_str": "56072310",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 592.4100000000001,
+      "our_aermod_ug_m3": 2163.88477
+    },
+    {
+      "date_str": "56072310",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 47.522999999999996,
+      "our_aermod_ug_m3": 566.6766
+    },
+    {
+      "date_str": "56072320",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 610200.0000000001,
+      "our_aermod_ug_m3": 531416.70082
+    },
+    {
+      "date_str": "56072320",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 255380.0,
+      "our_aermod_ug_m3": 210674.05049
+    },
+    {
+      "date_str": "56072320",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 80230.0,
+      "our_aermod_ug_m3": 77571.62382
+    },
+    {
+      "date_str": "56072320",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 24747.0,
+      "our_aermod_ug_m3": 28693.12241
+    },
+    {
+      "date_str": "56072320",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 9040.000000000002,
+      "our_aermod_ug_m3": 10787.28543
+    },
+    {
+      "date_str": "56072322",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 604800.0,
+      "our_aermod_ug_m3": 621166.67273
+    },
+    {
+      "date_str": "56072322",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 249408.0,
+      "our_aermod_ug_m3": 255559.49665
+    },
+    {
+      "date_str": "56072322",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 92160.0,
+      "our_aermod_ug_m3": 96683.69146
+    },
+    {
+      "date_str": "56072322",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 30700.800000000003,
+      "our_aermod_ug_m3": 36372.07795
+    },
+    {
+      "date_str": "56072322",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 13593.599999999999,
+      "our_aermod_ug_m3": 13804.5224
+    },
+    {
+      "date_str": "56072511",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 202581.99999999997,
+      "our_aermod_ug_m3": 164751.03854
+    },
+    {
+      "date_str": "56072511",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 51001.8,
+      "our_aermod_ug_m3": 49840.79264
+    },
+    {
+      "date_str": "56072511",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 12216.0,
+      "our_aermod_ug_m3": 14777.52239
+    },
+    {
+      "date_str": "56072511",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 1913.84,
+      "our_aermod_ug_m3": 4197.85618
+    },
+    {
+      "date_str": "56072511",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 336.95799999999997,
+      "our_aermod_ug_m3": 1147.84412
+    },
+    {
+      "date_str": "56072514",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 156860.0,
+      "our_aermod_ug_m3": 147170.10822
+    },
+    {
+      "date_str": "56072514",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 48576.0,
+      "our_aermod_ug_m3": 42612.56587
+    },
+    {
+      "date_str": "56072514",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 14167.999999999998,
+      "our_aermod_ug_m3": 12632.58867
+    },
+    {
+      "date_str": "56072514",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 3005.64,
+      "our_aermod_ug_m3": 3709.3357
+    },
+    {
+      "date_str": "56072514",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 712.4480000000001,
+      "our_aermod_ug_m3": 1066.2477
+    },
+    {
+      "date_str": "56072522",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 269261.0,
+      "our_aermod_ug_m3": 182087.2338
+    },
+    {
+      "date_str": "56072522",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 93656.0,
+      "our_aermod_ug_m3": 61511.82769
+    },
+    {
+      "date_str": "56072522",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 27842.299999999996,
+      "our_aermod_ug_m3": 19650.64598
+    },
+    {
+      "date_str": "56072522",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 8602.1,
+      "our_aermod_ug_m3": 6450.51989
+    },
+    {
+      "date_str": "56072522",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 3033.64,
+      "our_aermod_ug_m3": 2335.83873
+    },
+    {
+      "date_str": "56072524",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 221671.99999999997,
+      "our_aermod_ug_m3": 158668.05009
+    },
+    {
+      "date_str": "56072524",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 80344.0,
+      "our_aermod_ug_m3": 52915.08135
+    },
+    {
+      "date_str": "56072524",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 26329.6,
+      "our_aermod_ug_m3": 16796.53134
+    },
+    {
+      "date_str": "56072524",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 8276.4,
+      "our_aermod_ug_m3": 5535.32858
+    },
+    {
+      "date_str": "56072524",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 2357.0799999999995,
+      "our_aermod_ug_m3": 1922.42396
+    },
+    {
+      "date_str": "56072921",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 167280.99999999997,
+      "our_aermod_ug_m3": 137505.24291
+    },
+    {
+      "date_str": "56072921",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 58078.0,
+      "our_aermod_ug_m3": 48064.53374
+    },
+    {
+      "date_str": "56072921",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 18118.699999999997,
+      "our_aermod_ug_m3": 16071.86814
+    },
+    {
+      "date_str": "56072921",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 5930.5,
+      "our_aermod_ug_m3": 5554.54462
+    },
+    {
+      "date_str": "56072921",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 1963.2,
+      "our_aermod_ug_m3": 2000.55468
+    },
+    {
+      "date_str": "56072923",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 148320.0,
+      "our_aermod_ug_m3": 147287.56257
+    },
+    {
+      "date_str": "56072923",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 48204.00000000001,
+      "our_aermod_ug_m3": 51591.85832
+    },
+    {
+      "date_str": "56072923",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 15985.600000000002,
+      "our_aermod_ug_m3": 17315.59734
+    },
+    {
+      "date_str": "56072923",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 5191.2,
+      "our_aermod_ug_m3": 6005.50981
+    },
+    {
+      "date_str": "56072923",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 1804.5600000000002,
+      "our_aermod_ug_m3": 2168.68522
+    },
+    {
+      "date_str": "56080113",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 286962.0,
+      "our_aermod_ug_m3": 122111.86387
+    },
+    {
+      "date_str": "56080113",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 38532.00000000001,
+      "our_aermod_ug_m3": 36870.17956
+    },
+    {
+      "date_str": "56080113",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 6033.300000000001,
+      "our_aermod_ug_m3": 10279.37329
+    },
+    {
+      "date_str": "56080113",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 1368.8999999999999,
+      "our_aermod_ug_m3": 2734.66611
+    },
+    {
+      "date_str": "56080113",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 215.982,
+      "our_aermod_ug_m3": 698.12696
+    },
+    {
+      "date_str": "56080224",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 483720.0,
+      "our_aermod_ug_m3": 518611.88181
+    },
+    {
+      "date_str": "56080224",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 191820.00000000003,
+      "our_aermod_ug_m3": 229418.3304
+    },
+    {
+      "date_str": "56080224",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 57546.0,
+      "our_aermod_ug_m3": 89496.83252
+    },
+    {
+      "date_str": "56080224",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 20683.2,
+      "our_aermod_ug_m3": 33569.96225
+    },
+    {
+      "date_str": "56080224",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 8381.7,
+      "our_aermod_ug_m3": 14146.65131
+    },
+    {
+      "date_str": "56080302",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 227005.0,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56080302",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 85905.0,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56080302",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 26767.5,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56080302",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 8922.5,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56080302",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 2523.2000000000003,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56080620",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 264960.0,
+      "our_aermod_ug_m3": 163172.8918
+    },
+    {
+      "date_str": "56080620",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 111366.0,
+      "our_aermod_ug_m3": 64503.29656
+    },
+    {
+      "date_str": "56080620",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 54647.99999999999,
+      "our_aermod_ug_m3": 25070.0005
+    },
+    {
+      "date_str": "56080713",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 194135.00000000003,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56080713",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 59755.70000000001,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56080713",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 17803.6,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56080713",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 3674.36,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56080713",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 688.469,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56080715",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 187008.0,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56080715",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 63894.4,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56080715",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 17824.2,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56080715",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 4636.24,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56080715",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 1178.54,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56081123",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 796000.0,
+      "our_aermod_ug_m3": 834757.35115
+    },
+    {
+      "date_str": "56081123",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 520000.0,
+      "our_aermod_ug_m3": 493872.33578
+    },
+    {
+      "date_str": "56081123",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 192799.99999999997,
+      "our_aermod_ug_m3": 226863.80832
+    },
+    {
+      "date_str": "56081123",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 60800.00000000001,
+      "our_aermod_ug_m3": 93674.30961
+    },
+    {
+      "date_str": "56081123",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 37040.0,
+      "our_aermod_ug_m3": 37103.43288
+    },
+    {
+      "date_str": "56081203",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 221649.99999999997,
+      "our_aermod_ug_m3": 206105.54813
+    },
+    {
+      "date_str": "56081203",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 77376.0,
+      "our_aermod_ug_m3": 77090.18832
+    },
+    {
+      "date_str": "56081203",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 22205.299999999996,
+      "our_aermod_ug_m3": 27269.22689
+    },
+    {
+      "date_str": "56081203",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 7254.0,
+      "our_aermod_ug_m3": 9830.31514
+    },
+    {
+      "date_str": "56081203",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 2039.1799999999998,
+      "our_aermod_ug_m3": 3640.76991
+    },
+    {
+      "date_str": "56081205",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 352758.0,
+      "our_aermod_ug_m3": 317339.10433
+    },
+    {
+      "date_str": "56081205",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 151636.0,
+      "our_aermod_ug_m3": 112768.54089
+    },
+    {
+      "date_str": "56081205",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 50394.0,
+      "our_aermod_ug_m3": 38077.97589
+    },
+    {
+      "date_str": "56081205",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 18341.6,
+      "our_aermod_ug_m3": 13115.10499
+    },
+    {
+      "date_str": "56081205",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 6310.599999999999,
+      "our_aermod_ug_m3": 5178.58535
+    },
+    {
+      "date_str": "56081403",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 434909.99999999994,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56081403",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 183141.0,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56081403",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 65037.0,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56081403",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 23740.5,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56081403",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 9536.1,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56081405",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 265080.0,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56081405",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 97008.0,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56081405",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 30230.4,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56081405",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 7557.6,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56081405",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 2064.2400000000002,
+      "our_aermod_ug_m3": 0.0
+    },
+    {
+      "date_str": "56081512",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 226779.99999999997,
+      "our_aermod_ug_m3": 165803.39651
+    },
+    {
+      "date_str": "56081512",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 52356.6,
+      "our_aermod_ug_m3": 50217.99938
+    },
+    {
+      "date_str": "56081512",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 14691.399999999998,
+      "our_aermod_ug_m3": 14823.34412
+    },
+    {
+      "date_str": "56081512",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 2287.52,
+      "our_aermod_ug_m3": 4273.31058
+    },
+    {
+      "date_str": "56081512",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 469.336,
+      "our_aermod_ug_m3": 1176.37948
+    },
+    {
+      "date_str": "56081514",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 174211.0,
+      "our_aermod_ug_m3": 132784.65605
+    },
+    {
+      "date_str": "56081514",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 45818.5,
+      "our_aermod_ug_m3": 39527.91545
+    },
+    {
+      "date_str": "56081514",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 13090.999999999998,
+      "our_aermod_ug_m3": 11186.6916
+    },
+    {
+      "date_str": "56081514",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 2648.41,
+      "our_aermod_ug_m3": 3136.13264
+    },
+    {
+      "date_str": "56081514",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 536.731,
+      "our_aermod_ug_m3": 862.4483
+    },
+    {
+      "date_str": "56081517",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 332640.0,
+      "our_aermod_ug_m3": 288112.63176
+    },
+    {
+      "date_str": "56081517",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 104832.0,
+      "our_aermod_ug_m3": 84573.10155
+    },
+    {
+      "date_str": "56081517",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 36388.799999999996,
+      "our_aermod_ug_m3": 25139.1609
+    },
+    {
+      "date_str": "56081517",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 7771.68,
+      "our_aermod_ug_m3": 7268.44091
+    },
+    {
+      "date_str": "56081517",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 2590.56,
+      "our_aermod_ug_m3": 2156.99675
+    },
+    {
+      "date_str": "56081519",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 518440.0,
+      "our_aermod_ug_m3": 312965.3586
+    },
+    {
+      "date_str": "56081519",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 184445.00000000003,
+      "our_aermod_ug_m3": 94721.33929
+    },
+    {
+      "date_str": "56081519",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 55931.700000000004,
+      "our_aermod_ug_m3": 27532.03619
+    },
+    {
+      "date_str": "56081519",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 19242.100000000002,
+      "our_aermod_ug_m3": 8759.39996
+    },
+    {
+      "date_str": "56081519",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 5822.4800000000005,
+      "our_aermod_ug_m3": 2675.14057
+    },
+    {
+      "date_str": "56082109",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 215486.99999999997,
+      "our_aermod_ug_m3": 190181.90011
+    },
+    {
+      "date_str": "56082109",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 62980.49999999999,
+      "our_aermod_ug_m3": 55566.36671
+    },
+    {
+      "date_str": "56082109",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 16239.6,
+      "our_aermod_ug_m3": 15914.97399
+    },
+    {
+      "date_str": "56082109",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 4497.119999999999,
+      "our_aermod_ug_m3": 4866.71287
+    },
+    {
+      "date_str": "56082109",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 1259.6099999999997,
+      "our_aermod_ug_m3": 1482.17284
+    },
+    {
+      "date_str": "56082111",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 202980.0,
+      "our_aermod_ug_m3": 143355.14139
+    },
+    {
+      "date_str": "56082111",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 63444.0,
+      "our_aermod_ug_m3": 42575.65543
+    },
+    {
+      "date_str": "56082111",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 17544.0,
+      "our_aermod_ug_m3": 12789.78168
+    },
+    {
+      "date_str": "56082111",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 3090.6000000000004,
+      "our_aermod_ug_m3": 3675.16839
+    },
+    {
+      "date_str": "56082111",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 535.5,
+      "our_aermod_ug_m3": 1040.33907
+    },
+    {
+      "date_str": "56082114",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 223076.0,
+      "our_aermod_ug_m3": 156941.78044
+    },
+    {
+      "date_str": "56082114",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 71651.59999999999,
+      "our_aermod_ug_m3": 47441.32531
+    },
+    {
+      "date_str": "56082114",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 17064.8,
+      "our_aermod_ug_m3": 13579.81956
+    },
+    {
+      "date_str": "56082114",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 3526.04,
+      "our_aermod_ug_m3": 3769.73444
+    },
+    {
+      "date_str": "56082114",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 552.036,
+      "our_aermod_ug_m3": 1044.71954
+    },
+    {
+      "date_str": "56082115",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 256000.0,
+      "our_aermod_ug_m3": 146538.90143
+    },
+    {
+      "date_str": "56082115",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 67481.6,
+      "our_aermod_ug_m3": 42997.86633
+    },
+    {
+      "date_str": "56082115",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 17100.8,
+      "our_aermod_ug_m3": 12017.11117
+    },
+    {
+      "date_str": "56082115",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 2703.36,
+      "our_aermod_ug_m3": 3370.50592
+    },
+    {
+      "date_str": "56082115",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 405.5040000000001,
+      "our_aermod_ug_m3": 934.16235
+    },
+    {
+      "date_str": "56082420",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 913040.0000000001,
+      "our_aermod_ug_m3": 696798.60638
+    },
+    {
+      "date_str": "56082420",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 519800.00000000006,
+      "our_aermod_ug_m3": 283209.38854
+    },
+    {
+      "date_str": "56082420",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 223740.00000000003,
+      "our_aermod_ug_m3": 105753.41537
+    },
+    {
+      "date_str": "56082420",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 81812.00000000001,
+      "our_aermod_ug_m3": 38594.53341
+    },
+    {
+      "date_str": "56082420",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 32815.200000000004,
+      "our_aermod_ug_m3": 16751.89798
+    },
+    {
+      "date_str": "56082422",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 413602.0,
+      "our_aermod_ug_m3": 320413.52893
+    },
+    {
+      "date_str": "56082422",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 164052.0,
+      "our_aermod_ug_m3": 126381.90862
+    },
+    {
+      "date_str": "56082422",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 59458.0,
+      "our_aermod_ug_m3": 45903.58129
+    },
+    {
+      "date_str": "56082422",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 21613.2,
+      "our_aermod_ug_m3": 16613.5308
+    },
+    {
+      "date_str": "56082422",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 9244.199999999999,
+      "our_aermod_ug_m3": 6695.93307
+    },
+    {
+      "date_str": "56082501",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 207927.0,
+      "our_aermod_ug_m3": 193554.16872
+    },
+    {
+      "date_str": "56082501",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 81539.99999999999,
+      "our_aermod_ug_m3": 68078.16982
+    },
+    {
+      "date_str": "56082501",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 26092.8,
+      "our_aermod_ug_m3": 22687.0562
+    },
+    {
+      "date_str": "56082501",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 7429.2,
+      "our_aermod_ug_m3": 7759.87732
+    },
+    {
+      "date_str": "56082501",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 2718.0,
+      "our_aermod_ug_m3": 2945.45879
+    },
+    {
+      "date_str": "56082502",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 304776.0,
+      "our_aermod_ug_m3": 260712.52478
+    },
+    {
+      "date_str": "56082502",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 107865.0,
+      "our_aermod_ug_m3": 98542.90543
+    },
+    {
+      "date_str": "56082502",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 35572.5,
+      "our_aermod_ug_m3": 34955.57462
+    },
+    {
+      "date_str": "56082502",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 12347.099999999999,
+      "our_aermod_ug_m3": 12616.02854
+    },
+    {
+      "date_str": "56082502",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 4590.0,
+      "our_aermod_ug_m3": 4675.17692
+    },
+    {
+      "date_str": "56082517",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 256795.0,
+      "our_aermod_ug_m3": 222715.89879
+    },
+    {
+      "date_str": "56082517",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 73892.0,
+      "our_aermod_ug_m3": 66409.8725
+    },
+    {
+      "date_str": "56082517",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 26389.999999999996,
+      "our_aermod_ug_m3": 19169.09427
+    },
+    {
+      "date_str": "56082517",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 7764.75,
+      "our_aermod_ug_m3": 5776.13539
+    },
+    {
+      "date_str": "56082517",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 1999.5500000000002,
+      "our_aermod_ug_m3": 1761.65887
+    },
+    {
+      "date_str": "56082519",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 289170.0,
+      "our_aermod_ug_m3": 68412.87908
+    },
+    {
+      "date_str": "56082519",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 130005.00000000001,
+      "our_aermod_ug_m3": 20282.58645
+    },
+    {
+      "date_str": "56082519",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 53865.0,
+      "our_aermod_ug_m3": 7154.07592
+    },
+    {
+      "date_str": "56082522",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 699480.0,
+      "our_aermod_ug_m3": 634006.07178
+    },
+    {
+      "date_str": "56082522",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 506520.00000000006,
+      "our_aermod_ug_m3": 317803.94361
+    },
+    {
+      "date_str": "56082522",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 222306.00000000003,
+      "our_aermod_ug_m3": 132624.54402
+    },
+    {
+      "date_str": "56082522",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 94068.00000000001,
+      "our_aermod_ug_m3": 52270.1017
+    },
+    {
+      "date_str": "56082522",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 36260.40000000001,
+      "our_aermod_ug_m3": 20273.34535
+    },
+    {
+      "date_str": "56082601",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 286825.0,
+      "our_aermod_ug_m3": 233728.89873
+    },
+    {
+      "date_str": "56082601",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 110880.0,
+      "our_aermod_ug_m3": 86809.79955
+    },
+    {
+      "date_str": "56082601",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 40424.99999999999,
+      "our_aermod_ug_m3": 30305.49882
+    },
+    {
+      "date_str": "56082601",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 13898.5,
+      "our_aermod_ug_m3": 10802.41995
+    },
+    {
+      "date_str": "56082601",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 5659.5,
+      "our_aermod_ug_m3": 3970.45019
+    },
+    {
+      "date_str": "56082711",
+      "arc_km": 0.05,
+      "real_observed_ug_m3": 178675.0,
+      "our_aermod_ug_m3": 135032.86518
+    },
+    {
+      "date_str": "56082711",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 51254.19999999999,
+      "our_aermod_ug_m3": 39844.5582
+    },
+    {
+      "date_str": "56082711",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 15212.899999999998,
+      "our_aermod_ug_m3": 11957.07289
+    },
+    {
+      "date_str": "56082711",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 3808.3299999999995,
+      "our_aermod_ug_m3": 3510.38056
+    },
+    {
+      "date_str": "56082711",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 873.9759999999999,
+      "our_aermod_ug_m3": 999.79096
+    },
+    {
+      "date_str": "56082714",
+      "arc_km": 0.1,
+      "real_observed_ug_m3": 104142.0,
+      "our_aermod_ug_m3": 80134.01672
+    },
+    {
+      "date_str": "56082714",
+      "arc_km": 0.2,
+      "real_observed_ug_m3": 29404.8,
+      "our_aermod_ug_m3": 23220.09216
+    },
+    {
+      "date_str": "56082714",
+      "arc_km": 0.4,
+      "real_observed_ug_m3": 7106.159999999999,
+      "our_aermod_ug_m3": 6333.87801
+    },
+    {
+      "date_str": "56082714",
+      "arc_km": 0.8,
+      "real_observed_ug_m3": 1848.0099999999998,
+      "our_aermod_ug_m3": 1739.47883
+    }
+  ]
+}
